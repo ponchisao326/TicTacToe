@@ -130,9 +130,7 @@ public class AIPlayer implements Player {
             if ((state[i][0].equals(player) && state[i][1].equals(player) && state[i][2].equals(player)) ||
                     (state[0][i].equals(player) && state[1][i].equals(player) && state[2][i].equals(player)))
                 return true;
-        if ((state[0][0].equals(player) && state[1][1].equals(player) && state[2][2].equals(player)) ||
-                (state[0][2].equals(player) && state[1][1].equals(player) && state[2][0].equals(player)))
-            return true;
-        return false;
+        return (state[0][0].equals(player) && state[1][1].equals(player) && state[2][2].equals(player)) ||
+                (state[0][2].equals(player) && state[1][1].equals(player) && state[2][0].equals(player));
     }
 }
